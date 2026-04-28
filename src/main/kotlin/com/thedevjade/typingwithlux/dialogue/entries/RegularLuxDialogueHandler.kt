@@ -76,7 +76,7 @@ class RegularLuxDialogueHandler(
 
         // Add optional goTo navigation
         if (entry.goTo.isNotEmpty()) {
-            pageBuilder.setGoTo(entry.goTo)
+            pageBuilder.setGoTo(listOf(entry.goTo))
         }
 
         // Add optional timer

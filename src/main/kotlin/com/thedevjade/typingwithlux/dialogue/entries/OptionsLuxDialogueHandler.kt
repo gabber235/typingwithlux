@@ -106,7 +106,7 @@ class OptionsLuxDialogueHandler(
 
             // Add goTo if specified
             if (option.goTo.isNotEmpty()) {
-                answerBuilder = answerBuilder.setGoTo(option.goTo)
+                answerBuilder = answerBuilder.setGoTo(listOf(option.goTo))
             }
 
             // Add reply messages if specified

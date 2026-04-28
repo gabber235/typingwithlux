@@ -1,7 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.2.20-RC2"
-    id("com.gradleup.shadow") version "8.3.0"
-    id("xyz.jpenilla.run-paper") version "2.3.1"
+    kotlin("jvm") version "2.3.21"
+    id("com.gradleup.shadow") version "9.4.0"
+    id("xyz.jpenilla.run-paper") version "3.0.1"
     id("com.typewritermc.module-plugin") version "2.1.0"
 }
 
@@ -29,7 +29,7 @@ typewriter {
         name = "TypingWithLux"
         shortDescription = "LuxDialogues in typewriter"
         description = "TypingWithLux is a simplistic extension that allows to interact with lux's api for dialogues and cinematics"
-        engineVersion = "0.9.0-beta-167"
+        engineVersion = "0.9.0-beta-172"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
 
         paper {
@@ -42,10 +42,10 @@ typewriter {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
-    implementation("org.aselstudios:LuxDialoguesAPI:3.0.4")
+    implementation("org.aselstudios:LuxDialoguesAPI:3.0.5")
     implementation("com.typewritermc:RoadNetworkExtension:0.9.0")
     implementation("com.typewritermc:EntityExtension:0.9.0")
-    compileOnly("me.clip:placeholderapi:2.11.6")
+    compileOnly("me.clip:placeholderapi:2.12.2")
 }
 
 tasks {
